@@ -1,0 +1,40 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://sanluisaparts.com/sitemap.xml
+
+# Crawl-delay para ser respetuoso con el servidor
+Crawl-delay: 1
+
+# Permitir acceso a recursos importantes
+Allow: /assets/
+Allow: /src/
+Allow: /*.js
+Allow: /*.css
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.svg
+Allow: /*.ico
+
+# Bloquear acceso a archivos de desarrollo
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /vite.config.js
+Disallow: /jsconfig.json
+Disallow: /README.md
+Disallow: /respaldo anterior/
+
+# Optimización para Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Optimización para Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1 

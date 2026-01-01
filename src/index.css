@@ -1,0 +1,57 @@
+:root {
+  --color-primary: #967C52;
+  --color-secondary: #A67C52;
+  --color-accent: #D4B996;
+  --color-background: #1A1A1A;
+  --color-surface: #2A2A2A;
+  --color-text: #E8D5C4;
+  --color-text-secondary: #B8A898;
+  --color-border: rgba(166, 124, 82, 0.2);
+  --color-shadow: rgba(0, 0, 0, 0.3);
+  --color-overlay: rgba(26, 26, 26, 0.9);
+  --color-success: #4CAF50;
+  --color-error: #f44336;
+  --color-warning: #ff9800;
+  --color-info: #2196f3;
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Playfair Display', serif;
+  --transition-speed: 0.3s;
+  --border-radius: 8px;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --box-shadow-hover: 0 6px 12px rgba(0, 0, 0, 0.15);
+  --shadow-sm: 0 2px 4px rgba(166, 124, 82, 0.1);
+  --shadow-md: 0 4px 6px rgba(166, 124, 82, 0.15);
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
